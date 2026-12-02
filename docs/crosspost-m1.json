@@ -490,8 +490,16 @@
     "youtube_url": "https://youtu.be/Z2__VjyOhig",
     "postsiva_media_id": "b1fae15a-2dbd-48e9-b053-e8ebba76f50a",
     "postsiva_media_url": "https://media.postsiva.com/87b0dd41-fca3-46a1-a5b7-206b65b75f59--learnaiwithuzair/library/b1fae15a-2dbd-48e9-b053-e8ebba76f50a.mp4",
-    "crossposted": false,
-    "crosspost_links": {},
+    "crossposted": true,
+    "crosspost_links": {
+      "instagram": "https://www.instagram.com/reel/DgdQbKfMb2M/",
+      "facebook": "https://www.facebook.com/reel/1815884016198508/",
+      "tiktok": "https://www.tiktok.com/@ai.with.uzair/video/7714783471700348181",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533968382078050304/",
+      "threads": "https://www.threads.com/@learn_ai_with_uzair/post/DgdQWjsTSSn",
+      "bluesky": "https://bsky.app/profile/uzair01.bsky.social/post/3n3ph347cqf2e",
+      "mastodon": "https://mastodon.social/@uzairyasin/117718256502632014"
+    },
     "planned_publish_utc": "2026-11-28T17:00:00Z",
     "media_reuploaded": true
   },
